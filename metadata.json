@@ -1,0 +1,6 @@
+{
+  "name": "Breast Cancer Diagnosis Prediction Platform",
+  "description": "Advanced ML predictive analytics platform for breast cancer diagnosis classification from fine needle aspirate cell nuclei measurements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
